@@ -1,0 +1,3 @@
+# v0.1 uses only the Python standard library (csv, sqlite3, datetime, argparse).
+# No third-party packages needed yet.
+# Added later (week 6): pytest

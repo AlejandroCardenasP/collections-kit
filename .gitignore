@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database and generated output (never commit real data)
+*.db
+*.sqlite
+*.sqlite3
+output/
+
+# Secrets and local config
+.env
+credentials*.json
+
+# Real data: only data/sample_*.csv (fictitious) is tracked
+data/*.csv
+!data/sample_*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
